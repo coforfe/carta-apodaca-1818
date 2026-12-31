@@ -1,0 +1,16 @@
+# AGI, ESTADO,32,N.10, PARES 64073, imagen 7. Un renglón de la cifra por línea; número=letra escrita encima.
+# Copia hecha en el visor el 31-12-2026 y mirada dos veces. Renglón 7, último número: la imagen corta el 5 final. Renglones 1 y 5: la o y la u están corregidas con tinta en el original. Renglón 14: el 5 de 1235 está repasado.
+20=c 1238=o 92=n 57=t 1235=a
+92=n 57=t 1238=o 114=s 30=g 1235=a 114=s 57=t 1238=o 114=s 100=r
+1236=e 20=c 1236=e 305=l 1238=o 114=s 63=y 20=c 1239=u 1223=i 25=d
+1235=a 25=d 1238=o 114=s 1236=e 305=l 805=h 1235=a 20=c 1236=e
+100=r 92=n 1238=o 114=s 25=d 1239=u 1236=e 87=ñ 1238=o 114=s
+25=d 1236=e 92=n 1239=u 1236=e 77=v 1235=a 1238=o 100=r 305=l
+1236=e 1235=a 92=n 114=s 63=y 57=t 1238=o 25=d 1235=a 305=l 1235=a
+305=l 1239=u 1223=i 114=s 1223=i 1235=a 92=n 1235=a 63=y
+1235=a 41=p 1238=o 100=r 20=c 1238=o 92=n 77=v 1236=e 92=n
+1223=i 1238=o 114=s 41=p 1238=o 305=l 1223=i 57=t 1223=i
+20=c 1238=o 114=s 1238=o 41=p 1238=o 100=r 77=v 1223=i 1235=a
+25=d 1236=e 1235=a 100=r 306=m 1235=a 114=s 41=p 1238=o 100=r
+114=s 1236=e 100=r 1235=a 52=q 1239=u 1236=e 305=l 1236=e
+114=s 57=t 1235=a 25=d 1238=o
